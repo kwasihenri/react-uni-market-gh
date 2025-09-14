@@ -1,0 +1,18 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  font-family: Verdana, sans-serif
+}
+a{
+  text-decoration: none;
+}
+html{
+  scroll-behavior: smooth;
+}
+.hide{
+  display: none;
+}
+.show{
+  display: block;
+}

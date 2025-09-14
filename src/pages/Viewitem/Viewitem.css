@@ -1,0 +1,77 @@
+
+.viewitem-container{
+    background-color: #f8f9fa;
+    padding: 10px;
+}
+.itembox{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+.card{
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 3px 3px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    padding: 5px;
+}
+.card h1{
+    text-align: center;
+    margin: 5px;
+}
+.itemcard .imgbox{
+    border-radius: inherit;
+    width: 100%;
+    max-height: 300px;
+    overflow: hidden;
+}
+.imgbox img{
+    width: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+    transition: 0.3s all;
+}
+.imgbox img:hover{
+    scale: 1.1;
+}
+
+.fa{
+    padding-right: 10px;
+}
+.iteminfocard{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+}
+.iteminfocard h3{
+    text-align: center;
+}
+.iteminfocard .itemprice{
+    align-self: flex-start;
+    color: #4caf50;
+}
+.viewitem-container .btn{
+    font-weight: bold;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    width: max-content;
+}
+
+.backbtn{
+    background-color: #4caf4fed;
+    align-self: flex-end;
+}
+.reportbtn{
+    background-color: #fc5c30ed;
+}
+.backbtn:hover{
+    background-color: #4caf50;
+}
+.reportbtn:hover{
+    background-color: #fc5c30;
+}
+
+

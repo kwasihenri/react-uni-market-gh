@@ -1,0 +1,72 @@
+.header{
+    position: relative;
+    max-height: 300px;
+    overflow: hidden;
+}
+.header img{
+    width: 100%;
+}
+.header .onbox{
+    position: absolute;
+    top: 10px;
+    inset: 0px;
+    padding: 20px;
+    max-width: 500px;
+    margin: 30px;
+    border-radius: 20px;
+    background-color: #ffe4c451;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.header .onbox h1{
+    color: #4caf50;
+    text-shadow: 0px 0px 10px rgb(150, 150, 150);
+    font-size: min(2em,5vw);
+}
+.header .onbox p{
+    font-size: min(1em, 2.5vw);
+}
+.header .onbox form{
+    place-self: center;
+    border-radius: 10px;
+    box-shadow: 0px 0px 2px 2px #0000001a;
+
+    >input[type="text"], button{
+        font-size: 1em;
+        border: 0px;
+        padding: 5px 10px;
+        outline: none;
+
+    }
+    >input[type="text"]::-webkit-input-placeholder{
+        width: 100%;
+        transition: 0.2s all;
+    }
+    >input[type="text"]:focus::-webkit-input-placeholder{
+        width: 0%;
+        transform: translateX(-100%);
+    }
+    >input[type="text"]{
+        border-radius: 10px 0px 0px 10px;
+        background-color: #ffffff51;
+    }
+    >button{
+        border-radius: 0px 10px 10px 0px;
+        cursor: pointer;
+    }
+    >input[type="text"]:focus{
+        background-color: #ffffff94;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+

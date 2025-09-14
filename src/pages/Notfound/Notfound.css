@@ -1,0 +1,22 @@
+
+.notfoundbox{
+    width: 100%;
+    min-height: 200px;
+    /* background-color: red; */
+    place-content: center;
+    place-items: center;
+}
+.notfoundbox a{
+    display: block;
+    background-color: #4caf50;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px;
+}
+.notfoundbox h1{
+    color: red;
+    margin: 20px;
+}
+

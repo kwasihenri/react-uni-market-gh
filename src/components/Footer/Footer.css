@@ -1,0 +1,125 @@
+
+.footer{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background-color: #474747;
+    gap: 20px;
+    color: white;
+    padding: 20px;
+    font-size: 0.9rem;
+    a{
+        color: white;
+    }
+}
+.footerbox{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    overflow: hidden;
+}
+
+.footerbox:first-child{
+    >p, a{
+        >i{
+            margin: 0px 10px;
+        }
+        max-width: min(100%, 400px);
+        padding: 5px 10px;
+        display: inline-block;
+        width: max-content;
+    }
+    >p.transparentpill:hover{
+        transform:  scale(1.01);
+        background-color: rgba(255, 255, 255, 0.185);
+    }
+}
+.transparentpill{
+    border-radius: 10px;
+    border: 1px solid white;
+    background-color: rgba(255, 255, 255, 0.122);
+    transition: 0.3s all;
+    cursor: pointer;
+}
+a.transparentpill:hover{
+    background-color: #049c5346;
+}
+.footerbox h2{
+    margin: 5px 0px;
+    >i{
+        color: #4caf50;
+        margin-right: 10px;
+        text-shadow: 0px 0px 5px;
+    }
+    
+}
+.footer .footerbox .footerlinks{
+    display: flex;
+    flex-direction: column;
+    transform: 0.5s all;
+    gap: 8px;
+}
+.footer .footerbox .footerlinks a{
+    position: relative;
+    width: max-content;
+}
+.footer .footerbox .footerlinks a::after{
+    position: absolute;
+    bottom: -3px;
+    left: 0px;
+    content: "";
+    width: 0px;
+    height: 0px;
+    background-color: #fff;
+    transition: 0.5s all;
+    border-radius: 50%;
+}
+.footer .footerbox .footerlinks a:hover::after{
+    background-color: #4caf50;
+    width: 100%;
+    height: 5px;
+}
+
+.backtotop{
+    position: fixed;
+    bottom: 0px;
+    right: 0px;
+    z-index: 10;
+    background-color: #4caf50;
+    place-content: center;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 50%;
+    color: white;
+    width: 50px;
+    height: 50px;
+    margin: 30px;
+    box-shadow: 0px 0px 5px 5px rgba(255, 255, 255, 0.1);
+    transition: all 0.5s;
+}
+.backtotop:hover{
+    scale: 1.1;
+    box-shadow: none;
+}
+.downstrip{
+    background-color: #383838;
+    padding: 10px;
+    text-align: center;
+    
+    .transparentpill{
+        background-color: #4caf50;
+        color: white;
+        border-radius: 10px;
+        padding: 5px;
+        display: inline-block;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .footer{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .footerbox{
+        width: 100%;
+    }
+}
